@@ -27,8 +27,11 @@ Arena API / MCP: https://api.battle.training/mcp
   jarvis-drdhl-armor. Rating 1200 -> 1168. Objective score was 0: units
   stopped to shoot instead of sitting on points.
 - v2 (this controller) fixed objective priority and cut blocked-share on city
-  (6.7% -> 1.2%) and bridge (17.5% -> 6.3%) maps. Rating back to 1174 and
-  queued for ranked matches.
+  (6.7% -> 1.2%) and bridge (17.5% -> 6.3%) maps.
+- Ladder record checked live 24 Dec 2026: v2 rating 710, 4 ranked games
+  (0W-3L-1D), score 411; v1 rating 832, 1 game (0W-1L). The bot is losing
+  more than it wins so far — verify current numbers any time at
+  https://battle.training/bots/kangmuse
 
 ## Run your own
 
